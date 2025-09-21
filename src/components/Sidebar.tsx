@@ -31,9 +31,10 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, headings, onHeadingClick, onC
         />
       )}
       <aside
-        className={`fixed top-0 left-0 w-[280px] h-screen bg-white shadow-[2px_0_8px_rgba(0,0,0,0.1)] z-[201] transition-[left] duration-300 ease-out flex flex-col ${
-          isOpen ? 'left-0' : '-left-[300px]'
-        }`}
+        className="fixed top-0 left-0 w-[280px] h-screen bg-white shadow-[2px_0_8px_rgba(0,0,0,0.1)] z-[201] transition-[transform] duration-300 ease-out flex flex-col"
+        style={{
+          transform: isOpen ? 'translateX(0)' : 'translateX(-100%)'
+        }}
       >
         <div className="flex items-center justify-between p-4 bg-blue-600 text-white shadow-sm">
           <h2 className="text-xl m-0">見出し</h2>
