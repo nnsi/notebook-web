@@ -31,7 +31,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, headings, onHeadingClick, onC
         />
       )}
       <aside
-        className="fixed top-0 left-0 w-[280px] h-screen bg-white shadow-[2px_0_8px_rgba(0,0,0,0.1)] z-[201] transition-[transform] duration-300 ease-out flex flex-col"
+        className="fixed top-0 left-0 w-[240px] sm:w-[280px] h-screen bg-white shadow-[2px_0_8px_rgba(0,0,0,0.1)] z-[201] transition-[transform] duration-300 ease-out flex flex-col"
         style={{
           transform: isOpen ? 'translateX(0)' : 'translateX(-100%)'
         }}

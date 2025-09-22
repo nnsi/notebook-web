@@ -7,6 +7,8 @@ interface EditorProps {
 
 export interface EditorRef {
   scrollToLine: (lineNumber: number) => void
+  getCursorPosition: () => number
+  setCursorPosition: (position: number) => void
 }
 
 const Editor = forwardRef<EditorRef, EditorProps>(({ content, onChange }, ref) => {
@@ -26,6 +28,18 @@ const Editor = forwardRef<EditorRef, EditorProps>(({ content, onChange }, ref) =
         const lineHeight = 24
         const scrollPosition = lineNumber * lineHeight
         textareaRef.current.scrollTop = scrollPosition
+      }
+    },
+    getCursorPosition: () => {
+      if (textareaRef.current) {
+        return textareaRef.current.selectionStart
+      }
+      return 0
+    },
+    setCursorPosition: (position: number) => {
+      if (textareaRef.current) {
+        textareaRef.current.setSelectionRange(position, position)
+        textareaRef.current.focus()
       }
     }
   }))

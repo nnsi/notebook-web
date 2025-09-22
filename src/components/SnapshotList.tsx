@@ -15,7 +15,7 @@ const SnapshotList: React.FC<SnapshotListProps> = ({
   onClose
 }) => {
   return (
-    <div className="absolute top-[60px] right-0 bottom-0 w-[400px] bg-white shadow-xl z-[80] flex flex-col">
+    <div className="absolute top-[120px] right-0 bottom-0 w-full sm:w-[400px] bg-white shadow-xl z-[80] flex flex-col">
       <div className="p-4 border-b flex items-center justify-between bg-gray-50">
         <h2 className="text-lg font-semibold text-gray-800">スナップショット</h2>
         <button
